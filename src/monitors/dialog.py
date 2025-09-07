@@ -50,10 +50,7 @@ def monitors_dialog() -> None:
 
 
 def fullscreen_dialog():
-    user_answer = input(
-        "What do you want to do with fullscreen?\n1)Enable\n2)Disable\n"
-    )
-    match user_answer:
+    match input("What do you want to do with fullscreen?\n1)Enable\n2)Disable\n"):
         case "1":
             write_settings({"Fullscreen": "true"})
         case "2":
@@ -62,9 +59,8 @@ def fullscreen_dialog():
             pass
 
 
-def main_dialog():
-    target_page = input("Choose options:\n1)Set resolution\n2)Toggle fullscreen\n")
-    match target_page:
+def dialog():
+    match input("Choose options:\n1)Set resolution\n2)Toggle fullscreen\n"):
         case "1":
             monitors_dialog()
         case "2":
